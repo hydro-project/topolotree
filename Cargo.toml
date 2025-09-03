@@ -4,9 +4,6 @@ publish = false
 version = "0.0.0"
 edition = "2024"
 
-[lints]
-workspace = true
-
 [[bin]]
 name = "topolotree"
 path = "src/main.rs"
@@ -24,7 +21,7 @@ name = "latency_measure"
 path = "src/latency_measure.rs"
 
 [dependencies]
-dfir_rs = { path = "../dfir_rs", features = [ "deploy_integration" ] }
+dfir_rs = { version = "0.14.0", features = [ "deploy_integration" ] }
 
 tokio = { version = "1.29.0", features = [ "full" ] }
 serde = { version = "1.0.197", features = ["rc"] }
